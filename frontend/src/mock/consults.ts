@@ -1,0 +1,65 @@
+import type { Consult } from "@/types";
+
+export const mockConsults: Consult[] = [
+  {
+    id: "c-001",
+    patientMrn: "AKI-100244",
+    patientName: "한복막",
+    diagnosis: "사구체신염 의증, 단백뇨",
+    keyLabs: "Cr 1.7 · eGFR 42 · UPCR 3.6 · Alb 2.8",
+    reason: "신증후군 범위 단백뇨로 신생검 시행. 사구체질환 감별 및 정량 분석 요청드립니다.",
+    urgency: "urgent",
+    status: "requested",
+    requestedBy: "홍신장",
+    requestedAt: "2026-06-14T08:30:00",
+    timeline: [
+      { id: "c001-t1", stage: "requested", label: "협진 요청", at: "2026-06-14T08:30:00", actor: "홍신장 (신장내과)" },
+    ],
+    reply: null,
+  },
+  {
+    id: "c-002",
+    patientMrn: "AKI-100258",
+    patientName: "오신우",
+    diagnosis: "CKD 급성 악화",
+    keyLabs: "Cr 3.9 · eGFR 17 · K 5.9 · UPCR 1.4",
+    reason: "만성 변화 정도와 급성 병변 동반 여부 판독 요청.",
+    urgency: "routine",
+    status: "in_progress",
+    requestedBy: "홍신장",
+    requestedAt: "2026-06-13T15:10:00",
+    timeline: [
+      { id: "c002-t1", stage: "requested", label: "협진 요청", at: "2026-06-13T15:10:00", actor: "홍신장 (신장내과)" },
+      { id: "c002-t2", stage: "received", label: "병리과 접수", at: "2026-06-13T16:02:00", actor: "이병리 (병리과)" },
+      { id: "c002-t3", stage: "analyzing", label: "AI 정량 분석 진행", at: "2026-06-14T09:05:00", actor: "분석 엔진" },
+    ],
+    reply: null,
+  },
+  {
+    id: "c-003",
+    patientMrn: "AKI-100231",
+    patientName: "정환자",
+    diagnosis: "급성 신손상 (AKI stage 2)",
+    keyLabs: "Cr 2.8 · eGFR 26 · K 5.4 · UPCR 2.1",
+    reason: "급성 세뇨관괴사 vs 사구체질환 감별 요청.",
+    urgency: "emergency",
+    status: "replied",
+    requestedBy: "홍신장",
+    requestedAt: "2026-06-12T11:00:00",
+    timeline: [
+      { id: "c003-t1", stage: "requested", label: "협진 요청", at: "2026-06-12T11:00:00", actor: "홍신장 (신장내과)" },
+      { id: "c003-t2", stage: "received", label: "병리과 접수", at: "2026-06-12T11:40:00", actor: "이병리 (병리과)" },
+      { id: "c003-t3", stage: "analyzing", label: "AI 정량 분석 완료", at: "2026-06-12T14:20:00", actor: "분석 엔진" },
+      { id: "c003-t4", stage: "read", label: "판독 완료", at: "2026-06-12T16:30:00", actor: "이병리 (병리과)" },
+      { id: "c003-t5", stage: "replied", label: "협진 회신", at: "2026-06-12T17:05:00", actor: "이병리 (병리과)" },
+    ],
+    reply: {
+      findings:
+        "총 18개 사구체 중 3개 전반적 경화. 급성 세뇨관 손상 소견과 함께 경도의 간질 섬유화(IFTA 약 15%) 관찰. 면역복합체 침착의 명확한 증거는 보이지 않음.",
+      diagnosis: "급성 세뇨관괴사 (ATN) 우세, 경도 만성 변화 동반",
+      recommendation: "신독성 약물 점검 및 수액 최적화 권고. 추적 신기능 회복 양상 모니터링.",
+      author: "이병리",
+      repliedAt: "2026-06-12T17:05:00",
+    },
+  },
+];

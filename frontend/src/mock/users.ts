@@ -1,0 +1,86 @@
+import type { Account } from "@/types";
+
+/**
+ * 데모 계정 시드. 비밀번호는 프론트 데모 한계상 평문(실서비스는 백엔드 해시).
+ * 로그인 안내용 계정: admin/Admin2026!, er_kim/Emer2026!, neph_hong/Neph2026!, path_lee/Path2026!
+ */
+export const mockUsers: Account[] = [
+  {
+    id: "u-admin",
+    username: "admin",
+    password: "Admin2026!",
+    name: "관리자",
+    role: "admin",
+    department: "시스템관리팀",
+    approval: "approved",
+    createdAt: "2026-01-02T09:00:00",
+    lastLoginAt: "2026-06-14T08:10:00",
+  },
+  {
+    id: "u-er",
+    username: "er_kim",
+    password: "Emer2026!",
+    name: "김응급",
+    role: "emergency",
+    department: "응급의학과",
+    approval: "approved",
+    createdAt: "2026-01-10T09:00:00",
+    lastLoginAt: "2026-06-14T07:40:00",
+  },
+  {
+    id: "u-neph",
+    username: "neph_hong",
+    password: "Neph2026!",
+    name: "홍신장",
+    role: "nephrology",
+    department: "신장내과",
+    approval: "approved",
+    createdAt: "2026-01-12T09:00:00",
+    lastLoginAt: "2026-06-13T18:20:00",
+  },
+  {
+    id: "u-path",
+    username: "path_lee",
+    password: "Path2026!",
+    name: "이병리",
+    role: "pathology",
+    department: "병리과",
+    approval: "approved",
+    createdAt: "2026-01-15T09:00:00",
+    lastLoginAt: "2026-06-14T08:55:00",
+  },
+  // 승인 대기 가입 요청 — 관리자 화면 데모
+  {
+    id: "u-pend-1",
+    username: "neph_park",
+    password: "Temp2026!",
+    name: "박세포",
+    role: "nephrology",
+    department: "신장내과",
+    approval: "pending",
+    createdAt: "2026-06-13T14:30:00",
+    lastLoginAt: null,
+  },
+  {
+    id: "u-pend-2",
+    username: "er_choi",
+    password: "Temp2026!",
+    name: "최응급",
+    role: "emergency",
+    department: "응급의학과",
+    approval: "pending",
+    createdAt: "2026-06-14T07:05:00",
+    lastLoginAt: null,
+  },
+  {
+    id: "u-rej-1",
+    username: "test_user",
+    password: "Temp2026!",
+    name: "테스트",
+    role: "pathology",
+    department: "병리과",
+    approval: "rejected",
+    createdAt: "2026-06-10T11:00:00",
+    lastLoginAt: null,
+  },
+];

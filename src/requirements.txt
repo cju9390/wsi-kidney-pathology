@@ -1,0 +1,10 @@
+openslide-python
+torch>=2.0
+torchvision
+timm
+opencv-python
+Pillow
+numpy
+pandas
+scikit-learn
+tqdm

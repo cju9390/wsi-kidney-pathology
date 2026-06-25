@@ -1,0 +1,63 @@
+# WSI raw data (too large)
+wsi_he_local/
+wsi_mt_local/
+kpmp_data/
+
+# Model checkpoints
+checkpoints/
+checkpoints_abmil_dino_256_he/
+checkpoints_abmil_dino_256_mt/
+checkpoints_abmil_dinov2_256_he/
+checkpoints_abmil_dinov2_256_mt/
+checkpoints_abmil_dinov2_512_he/
+checkpoints_abmil_dinov2_512_mt/
+checkpoints_abmil_hibou_512_he/
+checkpoints_abmil_hibou_512_mt/
+checkpoints_abmil_phikon_512_he/
+checkpoints_abmil_phikon_512_mt/
+checkpoints_dino_he/
+checkpoints_dino_mt/
+
+# Extracted features
+features_dino_256_he/
+features_dino_256_mt/
+features_dinov2_256_he/
+features_dinov2_256_mt/
+features_dinov2_512_he/
+features_dinov2_512_mt/
+features_ep200/
+features_hibou_512_he/
+features_hibou_512_mt/
+features_phikon_512_he/
+features_phikon_512_mt/
+
+# Generated outputs
+clinical_tmp/
+inference_cache/
+dicom_output/
+logs/
+
+# Data files
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# API cache
+api/cache/
+api/__pycache__/
+src/__pycache__/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
